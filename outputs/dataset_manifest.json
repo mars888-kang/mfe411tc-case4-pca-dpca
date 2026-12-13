@@ -1,0 +1,243 @@
+{
+  "source_repository": "https://github.com/camaramm/tennessee-eastman-profBraatz",
+  "source_revision": "0643318858ce7c87292bd59820b459e12a13d009",
+  "license_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/LICENSE",
+  "license_sha256": "70a00a943dd2ef2a1749e694fca4340b588a9c71764e9860d4854e1362a8030d",
+  "sampling_interval_minutes": 3,
+  "feature_columns_in_order": [
+    "xmeas_01",
+    "xmeas_02",
+    "xmeas_03",
+    "xmeas_04",
+    "xmeas_05",
+    "xmeas_06",
+    "xmeas_07",
+    "xmeas_08",
+    "xmeas_09",
+    "xmeas_10",
+    "xmeas_11",
+    "xmeas_12",
+    "xmeas_13",
+    "xmeas_14",
+    "xmeas_15",
+    "xmeas_16",
+    "xmeas_17",
+    "xmeas_18",
+    "xmeas_19",
+    "xmeas_20",
+    "xmeas_21",
+    "xmeas_22",
+    "xmeas_23",
+    "xmeas_24",
+    "xmeas_25",
+    "xmeas_26",
+    "xmeas_27",
+    "xmeas_28",
+    "xmeas_29",
+    "xmeas_30",
+    "xmeas_31",
+    "xmeas_32",
+    "xmeas_33",
+    "xmeas_34",
+    "xmeas_35",
+    "xmeas_36",
+    "xmeas_37",
+    "xmeas_38",
+    "xmeas_39",
+    "xmeas_40",
+    "xmeas_41",
+    "xmv_01",
+    "xmv_02",
+    "xmv_03",
+    "xmv_04",
+    "xmv_05",
+    "xmv_06",
+    "xmv_07",
+    "xmv_08",
+    "xmv_09",
+    "xmv_10",
+    "xmv_11"
+  ],
+  "runs": [
+    {
+      "raw_path": "data/raw/braatz/d00.dat",
+      "source_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/d00.dat",
+      "raw_bytes": 416049,
+      "git_blob_sha1": "ffcb9a1b4f34412bc3ef9a91ff19862e720f3c42",
+      "raw_sha256": "4c3c0b11eefacf93e5d2529e2866d7a625e37aa9153d0f95fae17a6c9e560deb",
+      "raw_shape": [
+        52,
+        500
+      ],
+      "raw_orientation": "variables_by_samples",
+      "prepared_shape_excluding_metadata": [
+        500,
+        52
+      ],
+      "nan_count": 0,
+      "infinity_count": 0,
+      "constant_features": [],
+      "prepared_path": "data/prepared/normal_train.csv",
+      "prepared_sha256": "39d76100a1bc28dace1d7c61cb72a77080871ed79c7df43ce7acdb52779de20c",
+      "fault_id": 0,
+      "fault_onset_index_zero_based": null,
+      "normal_samples": 500,
+      "fault_active_samples": 0
+    },
+    {
+      "raw_path": "data/raw/braatz/d00_te.dat",
+      "source_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/d00_te.dat",
+      "raw_bytes": 799680,
+      "git_blob_sha1": "a64b904657520e922bc5480031b52824e020d7c5",
+      "raw_sha256": "57d56da4199e3d73582855d810be1d13d931386fd728bf1694798c7b0a03678c",
+      "raw_shape": [
+        960,
+        52
+      ],
+      "raw_orientation": "samples_by_variables",
+      "prepared_shape_excluding_metadata": [
+        960,
+        52
+      ],
+      "nan_count": 0,
+      "infinity_count": 0,
+      "constant_features": [],
+      "prepared_path": "data/prepared/normal_test.csv",
+      "prepared_sha256": "d4eb02e1ddba16d429695f837ddd8eee8a98de238f634a71b754cbb3e7edce31",
+      "fault_id": 0,
+      "fault_onset_index_zero_based": null,
+      "normal_samples": 960,
+      "fault_active_samples": 0
+    },
+    {
+      "raw_path": "data/raw/braatz/d01_te.dat",
+      "source_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/d01_te.dat",
+      "raw_bytes": 799680,
+      "git_blob_sha1": "fc149090376bc4f1a33dd8c324b9a031a9972458",
+      "raw_sha256": "e7e6992fb39664e739fccbc001a1c5d5f7cb21829544f734ca3f282c26f680e5",
+      "raw_shape": [
+        960,
+        52
+      ],
+      "raw_orientation": "samples_by_variables",
+      "prepared_shape_excluding_metadata": [
+        960,
+        52
+      ],
+      "nan_count": 0,
+      "infinity_count": 0,
+      "constant_features": [],
+      "prepared_path": "data/prepared/fault_01_test.csv",
+      "prepared_sha256": "2ac51688943b96a6ef81168cb1385a5a3b781a2cea97c61869589fc4a455fe6c",
+      "fault_id": 1,
+      "fault_onset_index_zero_based": 160,
+      "normal_samples": 160,
+      "fault_active_samples": 800,
+      "prefault_rows_exactly_equal_to_normal_test": 0
+    },
+    {
+      "raw_path": "data/raw/braatz/d03_te.dat",
+      "source_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/d03_te.dat",
+      "raw_bytes": 799680,
+      "git_blob_sha1": "a5d4840963aa6d7e17c8f80538037c465ed99e3a",
+      "raw_sha256": "b7bf6f2ed7cff0a5577898b009edd252b9bdf6ee9ff7dbeacf9af9aa4c6abace",
+      "raw_shape": [
+        960,
+        52
+      ],
+      "raw_orientation": "samples_by_variables",
+      "prepared_shape_excluding_metadata": [
+        960,
+        52
+      ],
+      "nan_count": 0,
+      "infinity_count": 0,
+      "constant_features": [],
+      "prepared_path": "data/prepared/fault_03_test.csv",
+      "prepared_sha256": "8a28f05f84d2c1bf63769b1610b593404a460f7b2ee56e4a98ce785db848b9ab",
+      "fault_id": 3,
+      "fault_onset_index_zero_based": 160,
+      "normal_samples": 160,
+      "fault_active_samples": 800,
+      "prefault_rows_exactly_equal_to_normal_test": 0
+    },
+    {
+      "raw_path": "data/raw/braatz/d04_te.dat",
+      "source_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/d04_te.dat",
+      "raw_bytes": 799680,
+      "git_blob_sha1": "9377b4bd9203cb8a01a88e3d37456d1a755f3d62",
+      "raw_sha256": "1ccb488dd5feac11aad54623451168abef066229e685872597897800363916f9",
+      "raw_shape": [
+        960,
+        52
+      ],
+      "raw_orientation": "samples_by_variables",
+      "prepared_shape_excluding_metadata": [
+        960,
+        52
+      ],
+      "nan_count": 0,
+      "infinity_count": 0,
+      "constant_features": [],
+      "prepared_path": "data/prepared/fault_04_test.csv",
+      "prepared_sha256": "a30a9325b8efa556eccdfadf4c2fbc3ad5ae5b157b4b48048b697014aad49dae",
+      "fault_id": 4,
+      "fault_onset_index_zero_based": 160,
+      "normal_samples": 160,
+      "fault_active_samples": 800,
+      "prefault_rows_exactly_equal_to_normal_test": 0
+    },
+    {
+      "raw_path": "data/raw/braatz/d13_te.dat",
+      "source_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/d13_te.dat",
+      "raw_bytes": 799680,
+      "git_blob_sha1": "970f2dd89aec346976c056e2ddbd3cf109a23325",
+      "raw_sha256": "2e34e0c427d6e41d77d6cae76550b7e95004f9f13bc093278ecf5c282a1c9f03",
+      "raw_shape": [
+        960,
+        52
+      ],
+      "raw_orientation": "samples_by_variables",
+      "prepared_shape_excluding_metadata": [
+        960,
+        52
+      ],
+      "nan_count": 0,
+      "infinity_count": 0,
+      "constant_features": [],
+      "prepared_path": "data/prepared/fault_13_test.csv",
+      "prepared_sha256": "2162ecb7635b0a75c19b6de6c75b0ceef2c7b6056d9af1f9e180b8aa260418c0",
+      "fault_id": 13,
+      "fault_onset_index_zero_based": 160,
+      "normal_samples": 160,
+      "fault_active_samples": 800,
+      "prefault_rows_exactly_equal_to_normal_test": 0
+    },
+    {
+      "raw_path": "data/raw/braatz/d14_te.dat",
+      "source_url": "https://github.com/camaramm/tennessee-eastman-profBraatz/blob/0643318858ce7c87292bd59820b459e12a13d009/d14_te.dat",
+      "raw_bytes": 799680,
+      "git_blob_sha1": "470cd21e376de39ac42990adf28a7ed004027f00",
+      "raw_sha256": "e8976d056c0769cebbcec3bcba89d2468040ccae7acbea55ebc3b2e56b217396",
+      "raw_shape": [
+        960,
+        52
+      ],
+      "raw_orientation": "samples_by_variables",
+      "prepared_shape_excluding_metadata": [
+        960,
+        52
+      ],
+      "nan_count": 0,
+      "infinity_count": 0,
+      "constant_features": [],
+      "prepared_path": "data/prepared/fault_14_test.csv",
+      "prepared_sha256": "d417872ae94442c39b5b695964bc410e22465edcd62dbb6f2a49f1fae74fc041",
+      "fault_id": 14,
+      "fault_onset_index_zero_based": 160,
+      "normal_samples": 160,
+      "fault_active_samples": 800,
+      "prefault_rows_exactly_equal_to_normal_test": 0
+    }
+  ]
+}

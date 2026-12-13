@@ -1,0 +1,53 @@
+column_1based,feature,group,description,unit,analyzer_period_min,analyzer_dead_time_min
+1,xmeas_01,continuous,A feed (stream 1),kscm/h,,
+2,xmeas_02,continuous,D feed (stream 2),kg/h,,
+3,xmeas_03,continuous,E feed (stream 3),kg/h,,
+4,xmeas_04,continuous,A and C feed (stream 4),kscm/h,,
+5,xmeas_05,continuous,Recycle flow (stream 8),kscm/h,,
+6,xmeas_06,continuous,Reactor feed flow (stream 6),kscm/h,,
+7,xmeas_07,continuous,Reactor pressure,kPa gauge,,
+8,xmeas_08,continuous,Reactor level,%,,
+9,xmeas_09,continuous,Reactor temperature,deg C,,
+10,xmeas_10,continuous,Purge flow (stream 9),kscm/h,,
+11,xmeas_11,continuous,Product separator temperature,deg C,,
+12,xmeas_12,continuous,Product separator level,%,,
+13,xmeas_13,continuous,Product separator pressure,kPa gauge,,
+14,xmeas_14,continuous,Product separator liquid outlet flow (stream 10),m3/h,,
+15,xmeas_15,continuous,Stripper level,%,,
+16,xmeas_16,continuous,Stripper pressure,kPa gauge,,
+17,xmeas_17,continuous,Stripper product flow (stream 11),m3/h,,
+18,xmeas_18,continuous,Stripper temperature,deg C,,
+19,xmeas_19,continuous,Stripper steam flow,kg/h,,
+20,xmeas_20,continuous,Compressor power,kW,,
+21,xmeas_21,continuous,Reactor cooling water outlet temperature,deg C,,
+22,xmeas_22,continuous,Separator cooling water outlet temperature,deg C,,
+23,xmeas_23,reactor_feed_analysis,Component A in reactor feed (stream 6),mol%,6,6
+24,xmeas_24,reactor_feed_analysis,Component B in reactor feed (stream 6),mol%,6,6
+25,xmeas_25,reactor_feed_analysis,Component C in reactor feed (stream 6),mol%,6,6
+26,xmeas_26,reactor_feed_analysis,Component D in reactor feed (stream 6),mol%,6,6
+27,xmeas_27,reactor_feed_analysis,Component E in reactor feed (stream 6),mol%,6,6
+28,xmeas_28,reactor_feed_analysis,Component F in reactor feed (stream 6),mol%,6,6
+29,xmeas_29,purge_gas_analysis,Component A in purge gas (stream 9),mol%,6,6
+30,xmeas_30,purge_gas_analysis,Component B in purge gas (stream 9),mol%,6,6
+31,xmeas_31,purge_gas_analysis,Component C in purge gas (stream 9),mol%,6,6
+32,xmeas_32,purge_gas_analysis,Component D in purge gas (stream 9),mol%,6,6
+33,xmeas_33,purge_gas_analysis,Component E in purge gas (stream 9),mol%,6,6
+34,xmeas_34,purge_gas_analysis,Component F in purge gas (stream 9),mol%,6,6
+35,xmeas_35,purge_gas_analysis,Component G in purge gas (stream 9),mol%,6,6
+36,xmeas_36,purge_gas_analysis,Component H in purge gas (stream 9),mol%,6,6
+37,xmeas_37,product_analysis,Component D in stripper product (stream 11),mol%,15,15
+38,xmeas_38,product_analysis,Component E in stripper product (stream 11),mol%,15,15
+39,xmeas_39,product_analysis,Component F in stripper product (stream 11),mol%,15,15
+40,xmeas_40,product_analysis,Component G in stripper product (stream 11),mol%,15,15
+41,xmeas_41,product_analysis,Component H in stripper product (stream 11),mol%,15,15
+42,xmv_01,manipulated,D feed valve (stream 2),% opening,,
+43,xmv_02,manipulated,E feed valve (stream 3),% opening,,
+44,xmv_03,manipulated,A feed valve (stream 1),% opening,,
+45,xmv_04,manipulated,A and C feed valve (stream 4),% opening,,
+46,xmv_05,manipulated,Compressor recycle valve,% opening,,
+47,xmv_06,manipulated,Purge valve (stream 9),% opening,,
+48,xmv_07,manipulated,Separator liquid outlet valve (stream 10),% opening,,
+49,xmv_08,manipulated,Stripper product outlet valve (stream 11),% opening,,
+50,xmv_09,manipulated,Stripper steam valve,% opening,,
+51,xmv_10,manipulated,Reactor cooling water valve,% opening,,
+52,xmv_11,manipulated,Condenser cooling water valve,% opening,,

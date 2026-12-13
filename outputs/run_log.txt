@@ -1,0 +1,35 @@
+Python 3.14.4, source revision 0643318858ce7c87292bd59820b459e12a13d009
+Settings: 350/150 chronological split, variance 90%, DPCA lag 2, nominal FAR 1%, single CPU thread.
+PCA: fit 350 x 52, retained 31, calibration 1/148, threshold 2.08241167295, fit 0.007009200 s, calibration 0.000235000 s
+DPCA: fit 348 x 156, retained 63, calibration 1/148, threshold 2.5667978595, fit 0.006217700 s, calibration 0.000343000 s
+PCA single fault_id=0: FAR=0.028184, FDR=None, first=None, delay_min=None, missed=None, monitoring=0.000869300 s (shared)
+PCA three_consecutive fault_id=0: FAR=0.000000, FDR=None, first=None, delay_min=None, missed=None, monitoring=0.000869300 s (shared)
+DPCA single fault_id=0: FAR=0.006263, FDR=None, first=None, delay_min=None, missed=None, monitoring=0.002812200 s (shared)
+DPCA three_consecutive fault_id=0: FAR=0.000000, FDR=None, first=None, delay_min=None, missed=None, monitoring=0.002812200 s (shared)
+PCA single fault_id=1: FAR=0.012658, FDR=0.9975, first=162, delay_min=6, missed=False, monitoring=0.000653300 s (shared)
+PCA three_consecutive fault_id=1: FAR=0.000000, FDR=0.995, first=164, delay_min=12, missed=False, monitoring=0.000653300 s (shared)
+DPCA single fault_id=1: FAR=0.000000, FDR=0.9975, first=162, delay_min=6, missed=False, monitoring=0.003096200 s (shared)
+DPCA three_consecutive fault_id=1: FAR=0.000000, FDR=0.995, first=164, delay_min=12, missed=False, monitoring=0.003096200 s (shared)
+PCA single fault_id=3: FAR=0.120253, FDR=0.035, first=213, delay_min=159, missed=False, monitoring=0.000973200 s (shared)
+PCA three_consecutive fault_id=3: FAR=0.037975, FDR=0.00125, first=699, delay_min=1617, missed=False, monitoring=0.000973200 s (shared)
+DPCA single fault_id=3: FAR=0.025316, FDR=0.0125, first=165, delay_min=15, missed=False, monitoring=0.003533300 s (shared)
+DPCA three_consecutive fault_id=3: FAR=0.000000, FDR=0.0, first=None, delay_min=None, missed=True, monitoring=0.003533300 s (shared)
+PCA single fault_id=4: FAR=0.031646, FDR=0.9925, first=160, delay_min=0, missed=False, monitoring=0.001528800 s (shared)
+PCA three_consecutive fault_id=4: FAR=0.000000, FDR=0.975, first=162, delay_min=6, missed=False, monitoring=0.001528800 s (shared)
+DPCA single fault_id=4: FAR=0.000000, FDR=1.0, first=160, delay_min=0, missed=False, monitoring=0.003131400 s (shared)
+DPCA three_consecutive fault_id=4: FAR=0.000000, FDR=0.9975, first=162, delay_min=6, missed=False, monitoring=0.003131400 s (shared)
+PCA single fault_id=13: FAR=0.018987, FDR=0.95125, first=197, delay_min=111, missed=False, monitoring=0.002058800 s (shared)
+PCA three_consecutive fault_id=13: FAR=0.000000, FDR=0.94625, first=203, delay_min=129, missed=False, monitoring=0.002058800 s (shared)
+DPCA single fault_id=13: FAR=0.012658, FDR=0.95125, first=199, delay_min=117, missed=False, monitoring=0.004348200 s (shared)
+DPCA three_consecutive fault_id=13: FAR=0.000000, FDR=0.94875, first=201, delay_min=123, missed=False, monitoring=0.004348200 s (shared)
+PCA single fault_id=14: FAR=0.012658, FDR=0.99875, first=161, delay_min=3, missed=False, monitoring=0.000642800 s (shared)
+PCA three_consecutive fault_id=14: FAR=0.000000, FDR=0.99625, first=163, delay_min=9, missed=False, monitoring=0.000642800 s (shared)
+DPCA single fault_id=14: FAR=0.025316, FDR=1.0, first=160, delay_min=0, missed=False, monitoring=0.003902300 s (shared)
+DPCA three_consecutive fault_id=14: FAR=0.000000, FDR=0.9975, first=162, delay_min=6, missed=False, monitoring=0.003902300 s (shared)
+Wrote 24 metric rows, 520 contribution rows and 14 figures.
+
+Verification: python -m pytest -q
+......                                                                   [100%]
+6 passed in 2.37s
+Repeatability passed: 24 metric rows and model configuration match excluding timers; 520 contribution rows and all 14 PNGs match byte for byte.
+Output validation passed: denominators, rates, onset-based delays, explicit missing detections, and contribution shares reconcile.

@@ -1,0 +1,31 @@
+# Local dataset copies and row-level derivatives
+/data/
+
+# Local Python environment and caches
+/.python/
+/.venv/
+__pycache__/
+/.pytest_cache/
+
+# Coursework drafts, internal notes and local run copies
+/report/
+/presentation/
+/PROJECT_STATE.md
+/outputs/technical_audit.md
+/reproduction/
+*.docx
+*.pdf
+*.pptx
+*.zip
+
+# Private material and local credentials
+private/
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
